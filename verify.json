@@ -1,0 +1,14 @@
+{
+  "status": "active",
+  "expiry": "2027-12-31",
+  "message": "Welcome to VU Smart Tools! Your license is active via GitHub.",
+  "notice": "License Active. Powered by GitHub Pages.",
+  "payment": 0,
+  "trial_info": {
+    "count": 0,
+    "remaining": 50,
+    "active": false,
+    "started": true,
+    "expiryDate": "N/A"
+  }
+}
